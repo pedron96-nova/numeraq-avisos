@@ -1,5 +1,5 @@
 version=9.9.9
 tipo=mejora
 enlace=https://github.com/pedron96-nova/numeraq-avisos/releases/
-mensaje=Prueba de aviso, no instalar. XD XD,
+mensaje=Prueba de aviso, no instalar. XD X,
 firma=hH/h7Y+1a79F64kyROh0eBJxbzVhOav4LiMvjgtYgM3fOXmPPzz+dLTEQMTEfiUn44uBZzVNWNWSdq4Xin6arw==
